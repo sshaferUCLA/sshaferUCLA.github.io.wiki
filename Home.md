@@ -8,6 +8,7 @@ Welcome to the sshaferUCLA.github.io wiki!
 ![1000031879](https://github.com/user-attachments/assets/5d645dd1-3d58-47c7-b1e3-cbf301da125e)
 
 * 03/24/2025 at 1 pm: surgery time pushed from 2:30 pm to 4 pm because the doctor is running late with another surgery 
+
 * 03/24/2025 at 11:50 am: We're waiting for Sharon to be taken for pre-op.
 ![1000031831](https://github.com/user-attachments/assets/df14cd74-54bd-4610-892b-13b782963ef6)
 
@@ -15,4 +16,5 @@ Welcome to the sshaferUCLA.github.io wiki!
 ![1000031827](https://github.com/user-attachments/assets/906952bf-fd40-4a2f-aefb-a54a343e1da0)
 
 * 03/21/2025 at 1 pm: Sharon created this wiki as an experiment & as a place to give updates on Sharon's surgery
+
 * 03/21/2025 at 9 am: Surgery is scheduled on 03/24/2025 at 2:30 pm at UCLA Ronald Reagan Hospital
