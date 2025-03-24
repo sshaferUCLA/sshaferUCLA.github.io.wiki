@@ -7,7 +7,7 @@ Welcome to the sshaferUCLA.github.io wiki!
 * 03/24/2025 at 4:00 pm: anesthesiologist took Sharon to surgery
 ![1000019875](https://github.com/user-attachments/assets/54081e08-ba96-41f3-b15c-efec4bcd3cc9)
 
-* 03/24/2025 at 2:45 pm: waiting in the Preparative Treatment Unit
+* 03/24/2025 at 2:45 pm: waiting in the Preoperative Treatment Unit
 ![1000031879](https://github.com/user-attachments/assets/5d645dd1-3d58-47c7-b1e3-cbf301da125e)
 
 * 03/24/2025 at 1 pm: surgery time pushed from 2:30 pm to 4 pm because the doctor is running late with another surgery 
