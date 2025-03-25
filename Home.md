@@ -2,6 +2,11 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/25/2025 at 7:00 am: Two doctors on the surgeon's team checked on Sharon. 
+![1000019978](https://github.com/user-attachments/assets/627c2434-2b2c-405f-95d9-dc445089e877)
+
+* 03/25/2025 overnight: Sharon was able to get and walk to the bathroom twice. 
+
 * 03/25/2025 at 12:15 am: Regina left to go home. Good news: Sharon says the refered pain in her right ear is gone. 
 
 * 03/24/2025 at 11:20 pm: Regina is visiting. Sharon can talk, but writing is easier. Sharon is in good spirits.
