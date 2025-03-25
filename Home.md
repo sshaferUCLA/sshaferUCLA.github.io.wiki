@@ -2,6 +2,8 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/24/2025 at 9:40 pm: Sharon is eating ice cream!
+
 * 03/24/2025 at 9:25 pm: She's downing some pain meds. I have a recliner chair for a bed. Yay. 
 ![1000019964](https://github.com/user-attachments/assets/06c526db-c31c-4215-a643-fb6b2855c61d)
 
