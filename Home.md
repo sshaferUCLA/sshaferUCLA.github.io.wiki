@@ -1,7 +1,8 @@
 Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
-*03/25/2025 at 4:50 pm: finally moved to a room of her own! It even has a window!
+
+* 03/25/2025 at 4:50 pm: finally moved to a room of her own! It even has a window!
 
 * 03/25/2025 at 2:45 pm: a nutritionist came and discussed diet. Sharon will have a protein shake for dinner tonight to get more nutrients.
 
