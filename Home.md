@@ -2,6 +2,8 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/24/2025 at 9:15 pm: It looks like Sharon will be more well monitored in the TCU than in a traditional room. Unfortunately, I won't be able to sleep even halfway comfortably in this area. We'll see.
+
 * 03/24/2025 at 9:05 pm: Sharon has been moved to a 'room' in the Transitional Care Unit. 
 
 * 03/24/2025 at 8:30 pm: Sharon is in the Post Anesthesia Care Unit. She's talking a bit, but still fairly drugged. 
