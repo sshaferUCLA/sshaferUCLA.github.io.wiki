@@ -2,6 +2,8 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/24/2025 at 7:30 pm: Just spoke with the surgeon. The surgery went well. Initial pathology of the tounge tumor margins is good. Neck dissection lymph removal was 1, 2, 3, and part of 4. (Full would be 1-5.) Removal of lymph glands is preventative. Pathology of lymph glands will determine if radiation is necessary. A stone in the salivary gland was also removed. I should be able to see her in her room by 8:30 pm.
+
 * 03/24/2025 at 7:20 pm: Sharon is in the recovery unit; not yet available for visitors.
 
 * 03/24/2025 at 7:11 pm: surgery has ended; no update from surgeon or staff yet, though
