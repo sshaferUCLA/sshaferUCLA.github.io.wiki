@@ -1,6 +1,7 @@
 Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
+* 03/25/2025 at 2:45 pm: a nutritionist came and discussed diet. Sharon will have a protein shake for dinner tonight to get more nutrients. 
 
 * 03/25/2025 at 9:10 am: walking around, after a trip to the bathroom
 ![1000019996](https://github.com/user-attachments/assets/a8c4197a-c827-4f99-a187-bb92c8a02a20)
