@@ -2,6 +2,8 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/24/2025 at 11:20 pm: Regina is visiting. Sharon can talk, but writing is easier. 
+
 * 03/24/2025 at 9:40 pm: Sharon is eating ice cream!
 
 * 03/24/2025 at 9:25 pm: She's downing some pain meds. I have a recliner chair for a bed. Yay. 
