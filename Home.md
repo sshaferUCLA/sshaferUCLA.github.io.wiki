@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/25/2025 at 9:10 am: walking around, after a trip to the bathroom
+![1000019996](https://github.com/user-attachments/assets/a8c4197a-c827-4f99-a187-bb92c8a02a20)
+
 * 03/25/2025 at 8:30 am: "blenderized liquid diet" breakfast. Yum!
 ![1000019989](https://github.com/user-attachments/assets/3e43f0ab-4cfc-45b5-bef4-e6d46d47419c)
 
