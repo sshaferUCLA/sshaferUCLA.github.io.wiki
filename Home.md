@@ -2,6 +2,8 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/25/2025 at 8:30 am: "blenderized liquid diet" breakfast. Yum!
+
 * 03/25/2025 at 7:00 am: Two doctors on the surgeon's team checked on Sharon. 
 ![1000019978](https://github.com/user-attachments/assets/627c2434-2b2c-405f-95d9-dc445089e877)
 
