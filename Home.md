@@ -2,6 +2,8 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/24/2025 at 5:00 pm: Note that Sharon is expected to be at the hospital for two nights.
+
 * 03/24/2025 at 4:49 pm: Surgery started. The whole procedure should take about three hours. So, finish around 7:00 pm.
 
 * 03/24/2025 at 4:00 pm: anesthesiologist took Sharon to surgery
