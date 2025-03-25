@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/24/2025 at 9:25 pm: She's downing some pain meds. I have a recliner chair for a bed. Yay. 
+![1000019964](https://github.com/user-attachments/assets/06c526db-c31c-4215-a643-fb6b2855c61d)
+
 * 03/24/2025 at 9:15 pm: It looks like Sharon will be more well monitored in the TCU than in a traditional room. Unfortunately, I won't be able to sleep even halfway comfortably in this area. We'll see.
 
 * 03/24/2025 at 9:05 pm: Sharon has been moved to a 'room' in the Transitional Care Unit. 
