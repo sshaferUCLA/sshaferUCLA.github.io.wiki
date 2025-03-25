@@ -2,6 +2,8 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/24/2025 at 7:20 pm: Sharon is in the recovery unit; not yet available for visitors.
+
 * 03/24/2025 at 7:11 pm: surgery has ended; no update from surgeon or staff yet, though
 
 * 03/24/2025 at 6:36 pm: received notification that surgery is in the closing phase
