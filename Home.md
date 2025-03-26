@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/26/2025 at 6:45 am; The surgical team came to check on Sharon. The drain on her neck is still productive, so they're considering if she can go home today or tomorrow. Because we live relatively close, that might allow her to leave. We'll see.
+![1000020057](https://github.com/user-attachments/assets/5f927156-ce78-499c-a1eb-427853b8e300)
+
 * 03/26/2025 at 6:35 am: Sharon is awake and going on a tour.
 ![1000020052](https://github.com/user-attachments/assets/dd03c39f-c087-4f35-a513-9692e853b423)
 
