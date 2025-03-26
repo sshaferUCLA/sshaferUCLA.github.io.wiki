@@ -2,7 +2,10 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
-* 03/25/2025 at 4:50 pm: finally moved to a room of her own! It even has a window!
+* 03/25/2025 at 9:45 pm: Looking at marmoleum flooring samples.
+![1000020044](https://github.com/user-attachments/assets/b444bac6-2185-4b98-b11e-c8031726b330)
+
+* 03/25/2025 at 4:50 pm: Finally moved to a room of her own! It even has a window!
 ![1000032010](https://github.com/user-attachments/assets/f13c26db-026d-476e-8474-265b1960830b)
 
 
