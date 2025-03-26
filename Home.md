@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/26/2025 at 11:30 am: There's no determination yet if Sharon will be going home today. She's still getting intravenous fluids. But, a nice nurse agreed to remove the second IV port from her left foot. (It was never used.) So now she can get a foot massage!
+![1000019961](https://github.com/user-attachments/assets/fa060a48-a1d2-499a-8be4-a24d2e6ea15f)
+
 * 03/26/2025 at 6:45 am: The surgical team came to check on Sharon. The drain on her neck is still productive, so they're considering if she can go home today or tomorrow. Because we live relatively close, that might allow her to leave sooner than later. We'll see.
 ![1000020057](https://github.com/user-attachments/assets/5f927156-ce78-499c-a1eb-427853b8e300)
 
