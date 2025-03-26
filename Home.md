@@ -2,6 +2,8 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/26/2025 at 3:40 pm: Sharon's been sleeping on and off this morning and afternoon. She has not been eating much of her soft, pureed foods; drinking meal replacement shakes instead. We expect she'll be staying another night in the hospital. 
+
 * 03/26/2025 at 1:00 pm: Romantic walk.
 ![1000020066](https://github.com/user-attachments/assets/9d37da86-e4db-457f-81f4-c2c6d1a89c2d)
 
