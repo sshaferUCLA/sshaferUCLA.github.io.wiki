@@ -2,7 +2,7 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
-* 03/26/2025 at 6:35 am; Sharon is awake and going on a tour.
+* 03/26/2025 at 6:35 am: Sharon is awake and going on a tour.
 ![1000020052](https://github.com/user-attachments/assets/dd03c39f-c087-4f35-a513-9692e853b423)
 
 * 03/25/2025 at 9:45 pm: Looking at marmoleum flooring samples.
