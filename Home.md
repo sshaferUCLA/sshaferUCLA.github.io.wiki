@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/26/2025 at 8:00 pm: Sharon is resting. She has a new IV line. Regina has left for the night to care for our dogs. They are definitely missing their mommy.
+![1000020089](https://github.com/user-attachments/assets/81940712-b4a9-40cb-9f7f-dd7fd254e5cb)
+
 * 03/26/2025 at 3:40 pm: Sharon's been sleeping on and off this morning and afternoon. She has not been eating much of her soft, pureed foods; drinking meal replacement shakes instead. We expect she'll be staying another night in the hospital. 
 
 * 03/26/2025 at 1:00 pm: Romantic walk.
