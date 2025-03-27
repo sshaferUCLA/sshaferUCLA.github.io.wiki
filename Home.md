@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/27/2025 at 9:00 am: chest x-ray
+![1000020118](https://github.com/user-attachments/assets/ad19bf64-9869-4758-989c-1d68c7a5d767)
+
 * 03/27/2025 at 7:30 am: Sharon's temp is 101. It's looking more likely she'll be here for another day. She really wants to go home, but we want her to stay home without any complications. She took a second walk, and is resting now. 
 
 * 03/27/2025 at 6:30 am: The surgeon's team doctors just came to check in on Sharon. Fever last night is a concern, but her healing looks normal. Swelling is usually worse on the third day, so her swallowing difficulty is expected. Doc suggested she might be staying another day.
