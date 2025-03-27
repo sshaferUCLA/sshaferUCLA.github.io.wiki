@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/27/2025 at 11:20 am: Sharon is a wonderful guinea pig for nursing students.
+![1000020128](https://github.com/user-attachments/assets/690138d7-6b8a-41ae-bf8e-a26320ddcd4a)
+
 * 03/27/2025 at 9:00 am: chest x-ray
 ![1000020118](https://github.com/user-attachments/assets/ad19bf64-9869-4758-989c-1d68c7a5d767)
 
