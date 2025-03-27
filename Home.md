@@ -2,7 +2,7 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
-* 03/27/2025 at 1;15 pm: Regina and I just returned from lunch at the Faculty Club. Of course, the surgeon visited her while we were away. Argh. I have no details about what was discussed. Oh well. Sharon is sleeping again.
+* 03/27/2025 at 1:15 pm: Regina and I just returned from lunch at the Faculty Club. Of course, the surgeon visited her while we were away. Argh. I have no details about what was discussed. Oh well. Sharon is sleeping again.
 ![1000020136](https://github.com/user-attachments/assets/e05d50db-dadb-4e20-920c-af8426c818ed)
 
 * 03/27/2025 at 11:20 am: Sharon is a wonderful guinea pig for nursing students.
