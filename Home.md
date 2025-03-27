@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/27/2025 at 6:30 am; The surgeon's team doctors just came to check in on Sharon. Fever last night is a concern, but her healing looks normal. Swelling is usually worse on the third day, so her swallowing difficulty is expected. 
+![1000020114](https://github.com/user-attachments/assets/122c4ef0-0869-4ccb-88ce-573cc9c03774)
+
 * 03/27/2025 at 6:10 am: Thursday. Sharon's temperature was elevated yesterday evening. Overnight her fever broke. She awoke at 5:30. We took a walk around the hallways. She's back in bed. Swallowing is still "excruciating." She's drinking fluids, but not eating even pureed food yet.  
 
 * 03/26/2025 at 8:00 pm: Sharon is resting. She has a new IV line. Regina has left for the night to care for our dogs. They are definitely missing their mommy.
