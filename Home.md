@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/28/2025 at 6:30 am: The surgeon's team just examined Sharon. They're ordering her released today!
+![1000020182](https://github.com/user-attachments/assets/70e68c5f-cc3d-4760-aa81-3fdb32ecb2bd)
+
 * 03/28/2025 at 6:10 am, Friday: Awake and out for a stroll. We expect a visit from the surgeon's team around 6:30, as usual. Hopefully we get good news.
 ![1000020180](https://github.com/user-attachments/assets/61c852ba-64b2-4e7d-a810-bbce4a89b57c)
 
