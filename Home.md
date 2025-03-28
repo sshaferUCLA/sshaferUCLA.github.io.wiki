@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/28/2025 at 8:30 am: drain line removal
+![1000020185](https://github.com/user-attachments/assets/21d6042f-5eda-4b6c-9282-6dbe65cc662f)
+
 * 03/28/2025 at 6:30 am: The surgeon's team just examined Sharon. They're ordering her released today!
 ![1000020182](https://github.com/user-attachments/assets/70e68c5f-cc3d-4760-aa81-3fdb32ecb2bd)
 
