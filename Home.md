@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/28/2025 at 6:10 am, Friday: Awake and out for a stroll. We expect a visit from the surgeon's team around 6:30, as usual. Hopefully we get good news.
+![1000020180](https://github.com/user-attachments/assets/61c852ba-64b2-4e7d-a810-bbce4a89b57c)
+
 * 03/27/2025 at 1:15 pm: Regina and I just returned from lunch at the Faculty Club. Of course, the surgeon visited her while we were away. Argh. I have no details about what was discussed. Oh well. Sharon is sleeping again.
 ![1000020136](https://github.com/user-attachments/assets/e05d50db-dadb-4e20-920c-af8426c818ed)
 
