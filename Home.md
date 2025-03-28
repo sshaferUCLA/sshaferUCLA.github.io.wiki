@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/28/2025 at 11:30 am: We got tired of waiting for transport, so we just walked out. I guess we'll just remove the IV Port when we get home.
+![1000020211](https://github.com/user-attachments/assets/a35e471f-5874-4674-920a-2be18fe319d4)
+
 * 03/28/2025 at 9:45 am: We have her discharge orders. Waiting for drugs to be delivered to the room. And then she can finally have the IV port removed.
 ![1000020199](https://github.com/user-attachments/assets/cc610d7d-8f3b-439c-8f95-613f70ba1306)
 
