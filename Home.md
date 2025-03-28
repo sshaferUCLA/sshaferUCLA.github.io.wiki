@@ -2,6 +2,9 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 ### Updates about Sharon's surgery
 
+* 03/28/2025 at 9:45 am: We have her discharge orders. Waiting for drugs to be delivered to the room. And then she can finally have the IV port removed.
+![1000020199](https://github.com/user-attachments/assets/cc610d7d-8f3b-439c-8f95-613f70ba1306)
+
 * 03/28/2025 at 8:30 am: drain line removal
 ![1000020185](https://github.com/user-attachments/assets/21d6042f-5eda-4b6c-9282-6dbe65cc662f)
 
