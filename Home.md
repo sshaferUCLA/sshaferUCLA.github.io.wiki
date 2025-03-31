@@ -1,6 +1,10 @@
 Welcome to the sshaferUCLA.github.io wiki!
 
-### Updates about Sharon's surgery
+[Note: This page is scheduled for removal on Friday, 04-Apr-2025.]
+
+**### Updates about Sharon's surgery**
+
+* 03/31/2025 at 10:00 am, Monday: Sharon's been getting better day by day at home. Thank you for sending your messages of support. She appreciates hearing from everyone. She has a follow-up appointment with the surgeon on Thursday. 
 
 * 03/28/2025 at 11:30 am: We got tired of waiting for transport, so we just walked out. I guess we'll just remove the IV Port when we get home.
 ![1000020211](https://github.com/user-attachments/assets/a35e471f-5874-4674-920a-2be18fe319d4)
