@@ -37,7 +37,7 @@ Welcome to the sshaferUCLA.github.io wiki!
 * 03/27/2025 at 6:30 am: The surgeon's team doctors just came to check in on Sharon. Fever last night is a concern, but her healing looks normal. Swelling is usually worse on the third day, so her swallowing difficulty is expected. Doc suggested she might be staying another day.
 ![1000020114](https://github.com/user-attachments/assets/122c4ef0-0869-4ccb-88ce-573cc9c03774)
 
-* 03/27/2025 at 6:10 am: Thursday. Sharon's temperature was elevated yesterday evening. Overnight her fever broke. She awoke at 5:30. We took a walk around the hallways. She's back in bed. Swallowing is still "excruciating." She's drinking fluids, but not eating even pureed food yet.  
+* 03/27/2025 at 6:10 am, Thursday: Sharon's temperature was elevated yesterday evening. Overnight her fever broke. She awoke at 5:30. We took a walk around the hallways. She's back in bed. Swallowing is still "excruciating." She's drinking fluids, but not eating even pureed food yet.  
 
 * 03/26/2025 at 8:00 pm: Sharon is resting. She has a new IV line. Regina has left for the night to care for our dogs. They are definitely missing their mommy.
 ![1000020089](https://github.com/user-attachments/assets/81940712-b4a9-40cb-9f7f-dd7fd254e5cb)
@@ -53,7 +53,7 @@ Welcome to the sshaferUCLA.github.io wiki!
 * 03/26/2025 at 6:45 am: The surgical team came to check on Sharon. The drain on her neck is still productive, so they're considering if she can go home today or tomorrow. Because we live relatively close, that might allow her to leave sooner than later. We'll see.
 ![1000020057](https://github.com/user-attachments/assets/5f927156-ce78-499c-a1eb-427853b8e300)
 
-* 03/26/2025 at 6:35 am: Sharon is awake and going on a tour.
+* 03/26/2025 at 6:35 am, Wednesday: Sharon is awake and going on a tour.
 ![1000020052](https://github.com/user-attachments/assets/dd03c39f-c087-4f35-a513-9692e853b423)
 
 * 03/25/2025 at 9:45 pm: Looking at marmoleum flooring samples.
@@ -76,7 +76,7 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 * 03/25/2025 overnight: Sharon was able to get up from bed and walk to the bathroom twice. 
 
-* 03/25/2025 at 12:15 am: Regina left to go home. Good news: Sharon says the refered pain in her right ear is gone. 
+* 03/25/2025 at 12:15 am, Tuesday: Regina left to go home. Good news: Sharon says the refered pain in her right ear is gone. 
 
 * 03/24/2025 at 11:20 pm: Regina is visiting. Sharon can talk, but writing is easier. Sharon is in good spirits.
 ![1000019971](https://github.com/user-attachments/assets/a237b2a0-1f12-4567-be8f-67f51466b036)
@@ -121,4 +121,4 @@ Welcome to the sshaferUCLA.github.io wiki!
 
 * 03/21/2025 at 1 pm: Sharon created this wiki as an experiment & as a place to give updates on Sharon's surgery
 
-* 03/21/2025 at 9 am: Surgery is scheduled on 03/24/2025 at 2:30 pm at UCLA Ronald Reagan Hospital
+* 03/21/2025 at 9 am, Monday: Surgery is scheduled on 03/24/2025 at 2:30 pm at UCLA Ronald Reagan Hospital
